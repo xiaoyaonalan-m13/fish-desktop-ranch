@@ -42,3 +42,4 @@ npm start
 ```
 
 - 原生桌面壁纸嵌入与鼠标穿透钩子源码位于 `native/WallpaperHelper.cs`，启动器源码位于 `native/Launcher.cs`。
+- 如果有bug或者任何问题请务必告知，感谢！
