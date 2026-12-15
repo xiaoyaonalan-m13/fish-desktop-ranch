@@ -1,0 +1,38 @@
+{
+  "name": "fish-desktop-ranch",
+  "version": "1.4.0",
+  "description": "Pixel-art desktop wallpaper idle game with livestock, fishing, day-night & season cycle, and encyclopedia.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "com.fish.desktopranch",
+    "productName": "摸鱼牧场垂钓壁纸",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "native/WallpaperHelper.exe",
+        "to": "native/WallpaperHelper.exe"
+      }
+    ],
+    "win": {
+      "target": [
+        "portable",
+        "nsis"
+      ]
+    }
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
